@@ -1,0 +1,14 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "bun": false,
+  "entry": [
+    "src/compile-cli.ts",
+    "src/selection-binding.ts",
+    "test/**/*.test.ts", "test/host-process.ts", "test/environment-local-http-client.ts", "test/neutral-member-worker.mjs",
+    "test/journey/direct.ts", "test/journey/alchemy.run.ts", "test/journey/local-http.ts",
+    "scripts/*.ts"
+  ],
+  "project": ["src/**/*.{ts,js,mjs}", "test/**/*.{ts,mjs}", "scripts/**/*.ts"],
+  "ignore": ["test/journey/fixture/**"],
+  "ignoreDependencies": ["tsrs", "shared-package"]
+}

@@ -1,0 +1,23 @@
+:root {
+  --bio-ink: #07152D;
+  --bio-night: #0B1228;
+  --bio-frost: #F8F6FF;
+  --bio-flame: #FF8A09;
+  --bio-ember: #FF4818;
+  --bio-royal: #2945DF;
+  --bio-spark: #08E2EF;
+  --bio-cream: #FFF3CE;
+  --bio-display: ui-rounded, Georgia, serif;
+  --bio-body: system-ui, sans-serif;
+  --bio-code: ui-monospace, monospace;
+}
+:root, [data-theme="light"] {
+  --bio-surface: #FFFFFF;
+  --bio-text: var(--bio-ink);
+  --bio-link: var(--bio-royal);
+}
+[data-theme="dark"] {
+  --bio-surface: var(--bio-night);
+  --bio-text: var(--bio-frost);
+  --bio-link: var(--bio-spark);
+}

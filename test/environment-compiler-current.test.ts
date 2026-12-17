@@ -1,0 +1,32 @@
+import { expect, test } from 'bun:test';
+import { chmod, mkdir, mkdtemp, realpath, rename, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { compilerIdentity } from '../src/compiler.ts';
+import { assertCompilerCurrent } from '../src/stack.ts';
+
+test('rechecks the captured compiler and libraries before an effect', async () => {
+  const root = await realpath(await mkdtemp(path.join(tmpdir(), 'biomancy-compiler-current-')));
+  const compiler = path.join(root, 'compiler'), library = path.join(root, 'lib.fixture.d.ts');
+  const first = '#!/bin/sh\nprintf "fixture-compiler\\n"\n';
+  await writeFile(compiler, first);
+  await chmod(compiler, 0o700);
+  await writeFile(library, 'declare const original: 1;\n');
+  const expected = compilerIdentity(compiler);
+  let effects = 0;
+  await assertCompilerCurrent(compiler, expected);
+  effects++;
+  await writeFile(library, 'declare const changed: 2;\n');
+  await expect((async () => { await assertCompilerCurrent(compiler, expected); effects++; })()).rejects.toThrow('Compiler or libraries changed');
+  await writeFile(library, 'declare const original: 1;\n');
+  await writeFile(compiler, `${first}# changed binary bytes\n`);
+  await expect((async () => { await assertCompilerCurrent(compiler, expected); effects++; })()).rejects.toThrow('Compiler or libraries changed');
+  await writeFile(compiler, first);
+  await rename(root, `${root}-old`);
+  await mkdir(root);
+  await writeFile(compiler, `${first}# replacement regular file\n`);
+  await chmod(compiler, 0o700);
+  await writeFile(library, 'declare const original: 1;\n');
+  await expect((async () => { await assertCompilerCurrent(compiler, expected); effects++; })()).rejects.toThrow('Compiler or libraries changed');
+  expect(effects).toBe(1);
+});

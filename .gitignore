@@ -1,0 +1,5 @@
+node_modules/
+.alchemy/
+.biomancy/
+dist/
+*.log

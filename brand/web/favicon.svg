@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="biomancy">
+<title>biomancy</title>
+<style>.night{display:none}@media(prefers-color-scheme:dark){.day{display:none}.night{display:inline}}</style><g class="day"><g stroke="#07152D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#07152D" stroke="#07152D" d="M3 33Q6 28 12 26Q19 15 20 13L7 18Q18 -4 33 6Q43 11 51 25Q59 27 61 34L58 39Q64 45 57 48Q60 54 48 54Q33 67 16 54Q4 55 7 48Q0 45 6 39Z"/>
+<path fill="#2945DF" d="M4 33Q7 29 14 26L22 12L8 17Q21 -3 34 8Q42 14 50 26Q58 28 60 34Q30 28 4 33Z"/>
+<path fill="#08E2EF" stroke="none" d="M32 10Q33 17 41 18Q33 19 32 26Q30 19 23 18Q30 17 32 10"/>
+<path fill="#FF4818" stroke-width="2.5" d="M20 40L5 35Q4 41 12 44L5 45Q6 52 19 50M44 40L59 35Q60 41 52 44L59 45Q58 52 45 50"/>
+<path fill="#FF8A09" stroke-width="3" d="M15 36Q28 30 49 34Q58 59 32 59Q8 58 15 36Z"/>
+<path stroke-width="3.5" d="M20 40L27 43M38 43L44 39M27 51Q33 53 38 49" fill="none"/>
+</g></g><g class="night"><g stroke="#07152D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#F8F6FF" stroke="#F8F6FF" d="M3 33Q6 28 12 26Q19 15 20 13L7 18Q18 -4 33 6Q43 11 51 25Q59 27 61 34L58 39Q64 45 57 48Q60 54 48 54Q33 67 16 54Q4 55 7 48Q0 45 6 39Z"/>
+<path fill="#2945DF" d="M4 33Q7 29 14 26L22 12L8 17Q21 -3 34 8Q42 14 50 26Q58 28 60 34Q30 28 4 33Z"/>
+<path fill="#08E2EF" stroke="none" d="M32 10Q33 17 41 18Q33 19 32 26Q30 19 23 18Q30 17 32 10"/>
+<path fill="#FF4818" stroke-width="2.5" d="M20 40L5 35Q4 41 12 44L5 45Q6 52 19 50M44 40L59 35Q60 41 52 44L59 45Q58 52 45 50"/>
+<path fill="#FF8A09" stroke-width="3" d="M15 36Q28 30 49 34Q58 59 32 59Q8 58 15 36Z"/>
+<path stroke-width="3.5" d="M20 40L27 43M38 43L44 39M27 51Q33 53 38 49" fill="none"/>
+</g></g>
+</svg>
